@@ -196,7 +196,7 @@ const AnimatedSignup = () => {
                 <path d="M12 0c-6.627 0-12 5.373-12 12s5.373 12 12 12 12-5.373 12-12-5.373-12-12-12zm3 8h-1.35c-.538 0-.65.221-.65.778v1.222h2l-.209 2h-1.791v7h-3v-7h-2v-2h2v-2.308c0-1.769.931-2.692 3.029-2.692h1.971v3z" />
               </svg>
             </button>
-            <button className="flex items-center justify-center py-3 px-4 bg-gray-900 rounded-xl hover:bg-gray-800 transition-colors border border-gray-700">
+            <button onClick={() => (window.location.href = "http://localhost:5000/auth/google")} className="flex items-center justify-center py-3 px-4 bg-gray-900 rounded-xl hover:bg-gray-800 transition-colors border border-gray-700">
               <svg
                 className="h-5 w-5 text-red-400"
                 fill="currentColor"
